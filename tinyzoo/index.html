@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Zoo — animal sounds for little ones</title>
+<meta name="description" content="Tiny Zoo is a gentle game for young children: tap animals to hear them, explore the farm and jungle, and wind down with bedtime mode.">
+<link rel="icon" href="icon.png" type="image/png">
+<style>
+  :root { --ink:#2b2a33; --muted:#6b6670; --line:#efe3cf; --bg:#fff8ee; --card:#fdecc8; --accent:#d97f00; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f5f0e8; --muted:#b5ada3; --line:#2b261f; --bg:#14110d; --card:#231d14; --accent:#FFB703; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 20px 64px; }
+  .hero { display:flex; align-items:center; gap:18px; }
+  .hero img { width:84px; height:84px; border-radius:22px; }
+  h1 { font-size:36px; line-height:1.1; margin:0; }
+  .tag { margin:18px 0 32px; font-size:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .card { background:var(--card); border-radius:16px; padding:16px 18px; }
+  .card b { display:block; margin-bottom:4px; }
+  .ar { direction:rtl; text-align:right; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; display:flex; flex-wrap:wrap; gap:16px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="Tiny Zoo app icon">
+    <h1>Tiny Zoo</h1>
+  </div>
+  <p class="tag">A gentle first game for little ones: tap the animals and hear them.</p>
+
+  <div class="grid">
+    <div class="card"><b>Animals to tap</b>Farm and zoo animals that move, react and say their name, with a fun fact for each.</div>
+    <div class="card"><b>Little worlds</b>A farm and a jungle where the animals wander, play and chat with each other.</div>
+    <div class="card"><b>Bedtime mode</b>A calm night on the farm where the animals fall asleep, with a sleep timer.</div>
+    <div class="card"><b>Made for kids</b>No accounts, no chat, no personalised ads. Settings and purchases sit behind a grown-up check.</div>
+  </div>
+
+  <section class="ar" lang="ar">
+    <h2>Tiny Zoo</h2>
+    <p>لعبة أولى لطيفة للصغار: اضغط على الحيوانات واسمع أصواتها، واستكشف المزرعة والغابة، واختم اليوم بوضع وقت النوم. بدون حسابات ولا محادثات ولا إعلانات مخصّصة.</p>
+  </section>
+
+  <footer>
+    <a href="privacy/">Privacy Policy · سياسة الخصوصية</a>
+    <span>Contact: <a href="mailto:theomarsamman@gmail.com">theomarsamman@gmail.com</a></span>
+    <span>© 2026 omars94</span>
+  </footer>
+</main>
+</body>
+</html>

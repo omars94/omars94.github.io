@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thimma · ذمّة — track what you lend and borrow</title>
+<meta name="description" content="Thimma is a simple Android app to track money you lend and borrow. Your records stay on your phone.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  :root { --ink:#111; --muted:#5f5f5f; --line:#e5e5e5; --bg:#fafafa; --card:#f2f2f2; --lend:#0F766E; --borrow:#E11D48; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f2; --muted:#a3a3a3; --line:#262626; --bg:#0b0b0b; --card:#161616; --lend:#2DD4BF; --borrow:#FB7185; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 20px 64px; }
+  .hero { display:flex; align-items:center; gap:18px; }
+  .hero img { width:84px; height:84px; border-radius:22px; border:1px solid #e5e5e5; }
+  h1 { font-size:36px; line-height:1.1; margin:0; }
+  h1 span { color:var(--muted); font-weight:600; margin-inline-start:8px; }
+  .tag { margin:18px 0 32px; font-size:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .card { background:var(--card); border-radius:16px; padding:16px 18px; }
+  .card b { display:block; margin-bottom:4px; }
+  .lend { color:var(--lend); } .borrow { color:var(--borrow); }
+  .ar { direction:rtl; text-align:right; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; display:flex; flex-wrap:wrap; gap:16px; }
+  a { color:var(--lend); }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.svg" alt="Thimma app icon">
+    <h1>Thimma<span>ذمّة</span></h1>
+  </div>
+  <p class="tag">A simple Android app to track the money you <span class="lend">lend</span> and <span class="borrow">borrow</span>.</p>
+
+  <div class="grid">
+    <div class="card"><b>Who owes what</b>Balances per person and currency, with partial payments.</div>
+    <div class="card"><b>Reminders</b>Due dates with notifications, and friendly reminders by WhatsApp or SMS.</div>
+    <div class="card"><b>Private by design</b>Records stay on your phone. Optional backup to your own Google Drive. Pro removes ads.</div>
+    <div class="card"><b>English &amp; العربية</b>Full Arabic support, light and dark themes, app lock.</div>
+  </div>
+
+  <section class="ar" lang="ar">
+    <h2>ذمّة</h2>
+    <p>تطبيق Android بسيط لتتبّع المال الذي <span class="lend">تُقرضه</span> و<span class="borrow">تقترضه</span>. سجلّاتك تبقى على هاتفك، مع نسخ احتياطي اختياري إلى Google Drive الخاص بك.</p>
+  </section>
+
+  <footer>
+    <a href="privacy/">Privacy Policy · سياسة الخصوصية</a>
+    <span>Contact: <a href="mailto:theomarsamman@gmail.com">theomarsamman@gmail.com</a></span>
+    <span>© 2026 omars94</span>
+  </footer>
+</main>
+</body>
+</html>
