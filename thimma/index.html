@@ -3,8 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thimma · ذمّة — track what you lend and borrow</title>
-<meta name="description" content="Thimma is a simple Android app to track money you lend and borrow. Your records stay on your phone.">
+<title>Thimma: Debt &amp; Loan Tracker app for Android · ذمّة لتتبّع الديون</title>
+<meta name="description" content="Thimma is a free Android debt tracker: record money you lend and borrow, track who owes you, get repayment reminders and back up to Google Drive. In English and Arabic.">
+<link rel="canonical" href="https://omars94.github.io/thimma/">
+<meta name="google-play-app" content="app-id=com.thimma.app">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Thimma: Debt &amp; Loan Tracker · ذمّة">
+<meta property="og:description" content="Track money you lend and borrow, with reminders and Google Drive backup. English and Arabic.">
+<meta property="og:url" content="https://omars94.github.io/thimma/">
+<meta property="og:image" content="https://omars94.github.io/thimma/icon-512.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Thimma","alternateName":"ذمّة","operatingSystem":"Android","applicationCategory":"FinanceApplication","description":"Track money you lend and borrow, who owes you, repayment reminders and Google Drive backup.","url":"https://omars94.github.io/thimma/","downloadUrl":"https://play.google.com/store/apps/details?id=com.thimma.app","installUrl":"https://play.google.com/store/apps/details?id=com.thimma.app","image":"https://omars94.github.io/thimma/icon-512.png","inLanguage":["en","ar"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Olive Studio"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is Thimma free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Thimma is free with one ad when the app opens. Thimma Pro is an optional one-time purchase that removes ads and adds insights, PDF statements, automatic backup, a widget and fingerprint unlock."}},
+{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"On your phone. You can optionally back it up to a private folder in your own Google Drive."}},
+{"@type":"Question","name":"Does Thimma support Arabic and multiple currencies?","acceptedAnswer":{"@type":"Answer","text":"Yes. The app is fully in English and Arabic and tracks balances in several currencies, such as USD and LBP."}}]}
+</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
   :root { --ink:#111; --muted:#5f5f5f; --line:#e5e5e5; --bg:#fafafa; --card:#f2f2f2; --lend:#0F766E; --borrow:#E11D48; }
@@ -21,6 +38,8 @@
   .card { background:var(--card); border-radius:16px; padding:16px 18px; }
   .card b { display:block; margin-bottom:4px; }
   .lend { color:var(--lend); } .borrow { color:var(--borrow); }
+  .play { display:inline-block; margin:8px 0 28px; } .play img { height:64px; }
+  h2 { font-size:22px; margin:36px 0 8px; } .faq p { margin:4px 0 14px; }
   .ar { direction:rtl; text-align:right; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); }
   footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; display:flex; flex-wrap:wrap; gap:16px; }
   a { color:var(--lend); }
@@ -32,7 +51,8 @@
     <img src="icon.svg" alt="Thimma app icon">
     <h1>Thimma<span>ذمّة</span></h1>
   </div>
-  <p class="tag">A simple Android app to track the money you <span class="lend">lend</span> and <span class="borrow">borrow</span>.</p>
+  <p class="tag">A simple Android app to track the money you <span class="lend">lend</span> and <span class="borrow">borrow</span>: a free debt and loan tracker for Android.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.thimma.app"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"></a>
 
   <div class="grid">
     <div class="card"><b>Who owes what</b>Balances per person and currency, with partial payments.</div>
@@ -41,15 +61,27 @@
     <div class="card"><b>English &amp; العربية</b>Full Arabic support, light and dark themes, app lock.</div>
   </div>
 
+  <section class="faq">
+    <h2>A simple debt tracker: who owes you, and who you owe</h2>
+    <p>Record every loan in seconds, add partial repayments, and see your balance with each person in USD, LBP or any currency. Set a due date and Thimma reminds you, or send a friendly reminder by WhatsApp or SMS.</p>
+    <h2>Questions</h2>
+    <p><b>Is Thimma free?</b><br>Yes, with one ad when the app opens. Thimma Pro is an optional one-time purchase that removes ads and adds insights, PDF statements, automatic Drive backup, a widget and fingerprint unlock.</p>
+    <p><b>Where is my data stored?</b><br>On your phone. You can optionally back it up to a private folder in your own Google Drive.</p>
+    <p><b>Does it support Arabic?</b><br>Yes, fully, in English and Arabic.</p>
+  </section>
+
   <section class="ar" lang="ar">
     <h2>ذمّة</h2>
     <p>تطبيق Android بسيط لتتبّع المال الذي <span class="lend">تُقرضه</span> و<span class="borrow">تقترضه</span>. سجلّاتك تبقى على هاتفك، مع نسخ احتياطي اختياري إلى Google Drive الخاص بك.</p>
+    <h3>تطبيق لتسجيل الديون والقروض</h3>
+    <p>سجّل الدين أو القرض بثوانٍ، أضف الدفعات الجزئية، واعرف من يدين لك ولمن تدين، بالدولار أو الليرة أو أي عملة. حدّد موعد السداد وسيذكّرك ذمّة، أو أرسل تذكيرًا لطيفًا عبر واتساب أو رسالة نصية. مجاني، مع ذمّة برو كشراء اختياري لمرة واحدة.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.thimma.app&amp;hl=ar"><img alt="احصل عليه من Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/ar_badge_web_generic.png"></a>
   </section>
 
   <footer>
     <a href="privacy/">Privacy Policy · سياسة الخصوصية</a>
     <span>Contact: <a href="mailto:theomarsamman@gmail.com">theomarsamman@gmail.com</a></span>
-    <span>© 2026 omars94</span>
+    <span>© 2026 Olive Studio</span>
   </footer>
 </main>
 </body>
